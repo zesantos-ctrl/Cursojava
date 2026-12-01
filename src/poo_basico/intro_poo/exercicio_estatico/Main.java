@@ -16,5 +16,7 @@ public class Main {
         double resultado = Conversao.dolarParaReal(amount, dolar);
 
         System.out.printf("Saldo de reais para comprar dolar = %.2f%n", resultado);
+    
+        teclado.close();
     }
 }

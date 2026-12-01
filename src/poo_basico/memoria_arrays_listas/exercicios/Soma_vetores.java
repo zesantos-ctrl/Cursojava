@@ -16,7 +16,6 @@ public class Soma_vetores {
         System.out.println("Digite os valores do vetor A:");
         for (int i = 0; i < n; i++) {
             a[i] = teclado.nextInt();
-
         }
 
         System.out.println("Digite os valores do vetor B:");
@@ -25,7 +24,6 @@ public class Soma_vetores {
         }
 
         for (int i = 0; i < n; i++) {
-
             c[i] = a[i] + b[i];
         }
 
@@ -33,5 +31,7 @@ public class Soma_vetores {
         for (int i = 0; i < n; i++) {
             System.out.printf(" %d\n", c[i]);
         }
+
+        teclado.close();
     }
 }

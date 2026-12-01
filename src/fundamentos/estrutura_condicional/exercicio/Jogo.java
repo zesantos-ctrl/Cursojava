@@ -18,5 +18,7 @@ public class Jogo {
             duracao = 24 - horaFinal + horaInicial;
         }
         System.out.println("O JOGO DUROU " + duracao + " HORA(S)");
+   
+        teclado.close();
     }
 }

@@ -14,5 +14,6 @@ public class NumeroBit {
         } else{
             System.out.println("6th bit is false");
         }
+        teclado.close();
     }
 }

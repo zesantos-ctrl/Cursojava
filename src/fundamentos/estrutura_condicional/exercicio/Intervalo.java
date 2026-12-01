@@ -17,5 +17,6 @@ public class Intervalo {
         } else {
             System.out.println("Intervalo (75,100]");
         }
+        teclado.close();
     }
 }

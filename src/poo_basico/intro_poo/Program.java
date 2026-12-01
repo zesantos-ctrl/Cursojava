@@ -33,5 +33,7 @@ public class Program {
         } else {
             System.out.println("y");
         }
+
+        teclado.close();
     }
 }

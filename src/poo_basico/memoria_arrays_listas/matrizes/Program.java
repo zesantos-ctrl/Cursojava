@@ -30,5 +30,6 @@ public class Program {
         }
 
         System.out.println("Numeros negativos: " + count);
+        teclado.close();
     }
 }

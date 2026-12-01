@@ -30,9 +30,9 @@ public class MaisVelho {
                 posicao = i;
             }
         }
+        System.out.println(maior);
 
         System.out.printf("Pessoa mais velha: %s\n", nome[posicao]);
-
     }
 
 }

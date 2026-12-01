@@ -46,5 +46,7 @@ public class Main {
         for (Funcionario t : f) {
             System.out.println(t);
         }
+
+        teclado.close();
     }
 }

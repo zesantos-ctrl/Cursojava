@@ -20,6 +20,7 @@ public class Vetor {
         }
         double avg = sum / n;
         System.out.printf("Media de altura: %.2f%n", avg);
+        
         teclado.close();
     }
 }
