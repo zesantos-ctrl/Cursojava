@@ -28,5 +28,7 @@ public class Soma_vetor {
         System.out.println();
         double avg = sum / n;
         System.out.printf("Media de altura: %.2f%n", avg);
+
+        teclado.close();
     }
 }

@@ -12,10 +12,10 @@ public class Main {
         r.width = teclado.nextDouble();
         r.height = teclado.nextDouble();
 
-        System.out.printf("%.2f%n",r.area());
-        System.out.printf("%.2f%n",r.perimetro());
-        System.out.printf("%.2f%n",r.diagonal());
+        System.out.printf("%.2f%n", r.area());
+        System.out.printf("%.2f%n", r.perimetro());
+        System.out.printf("%.2f%n", r.diagonal());
 
-
+        teclado.close();
     }
 }

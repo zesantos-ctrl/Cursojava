@@ -26,6 +26,6 @@ public class Numeros_pares {
         }
         System.out.println();
         System.out.print("QUANTIDADE DE PARES = " + contador);
-
+        teclado.close();
     }
 }

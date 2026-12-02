@@ -35,8 +35,8 @@ public class DadosPessoas {
         int qtdmulher = 0;
         double alturaTotal = 0;
 
-        for(int i = 0; i < n; i++) {
-            if (genero[i]=='M'){
+        for (int i = 0; i < n; i++) {
+            if (genero[i] == 'M') {
                 qtdhomens++;
             } else {
                 qtdmulher++;
@@ -47,9 +47,9 @@ public class DadosPessoas {
         double alturaMedia = alturaTotal / qtdmulher;
 
         System.out.printf("Menor altura = %.2f\n", menor);
-	    System.out.printf("Maior altura = %.2f\n", maior);
-	    System.out.printf("Media das alturas das mulheres = %.2f\n", alturaMedia);
-	    System.out.printf("Numero de homens = %d\n", qtdhomens);
-
+        System.out.printf("Maior altura = %.2f\n", maior);
+        System.out.printf("Media das alturas das mulheres = %.2f\n", alturaMedia);
+        System.out.printf("Numero de homens = %d\n", qtdhomens);
+        teclado.close();
     }
 }

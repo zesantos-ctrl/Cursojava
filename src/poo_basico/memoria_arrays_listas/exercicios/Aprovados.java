@@ -30,6 +30,6 @@ public class Aprovados {
                 System.out.printf("%s\n", nome[i]);
             }
         }
-
+        teclado.close();
     }
 }
