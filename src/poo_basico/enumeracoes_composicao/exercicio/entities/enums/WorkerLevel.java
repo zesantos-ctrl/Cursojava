@@ -1,4 +1,4 @@
-package enumeracoes_composicao.exercicio.entities.enums;
+package poo_basico.enumeracoes_composicao.exercicio.entities.enums;
 
 public enum WorkerLevel {
 

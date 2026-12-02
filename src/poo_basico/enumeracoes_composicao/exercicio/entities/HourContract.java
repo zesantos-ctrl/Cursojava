@@ -1,4 +1,4 @@
-package enumeracoes_composicao.exercicio.entities;
+package poo_basico.enumeracoes_composicao.exercicio.entities;
 
 import java.util.Date;
 
@@ -39,6 +39,10 @@ public class HourContract {
 
     public void setHours(Integer hours) {
         this.hours = hours;
+    }
+
+    public double totalValues() {
+        return valuePrHour * hours;
     }
 
 }

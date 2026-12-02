@@ -1,4 +1,4 @@
-package enumeracoes_composicao.exercicio.entities;
+package poo_basico.enumeracoes_composicao.exercicio.entities;
 
 public class Departamento {
 
