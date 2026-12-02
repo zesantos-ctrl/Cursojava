@@ -1,8 +1,6 @@
-package enumeracoes_composicao.exercicio.entities;
+package poo_basico.enumeracoes_composicao.exercicio.entities;
 
 
-import poo_basico.enumeracoes_composicao.exercicio.entities.Departamento;
-import poo_basico.enumeracoes_composicao.exercicio.entities.HourContract;
 import poo_basico.enumeracoes_composicao.exercicio.entities.enums.WorkerLevel;
 
 import java.util.ArrayList;
