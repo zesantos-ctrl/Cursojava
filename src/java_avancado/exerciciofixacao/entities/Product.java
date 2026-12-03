@@ -29,7 +29,7 @@ public class Product {
         this.preco = preco;
     }
 
-    public double priceTeg() {
-        return preco;
+    public String priceTag() {
+        return preco + " - " + nome;
     }
 }
