@@ -1,26 +1,26 @@
 package java_avancado.herenca_polimorfismo.entities;
 
-public class Acount {
+public class Account {
 
-    private Integer numbre;
+    private Integer number;
     private String holder;
-    private double balance;
+    protected double balance;
 
-    public Acount() {
+    public Account() {
     }
 
-    public Acount(Integer numbre, String holder, double balance) {
-        this.numbre = numbre;
+    public Account(Integer number, String holder, double balance) {
+        this.number = number;
         this.holder = holder;
         this.balance = balance;
     }
 
-    public Integer getNumbre() {
-        return numbre;
+    public Integer getnumber() {
+        return number;
     }
 
-    public void setNumbre(Integer numbre) {
-        this.numbre = numbre;
+    public void setnumber(Integer number) {
+        this.number = number;
     }
 
     public String getHolder() {
@@ -36,7 +36,7 @@ public class Acount {
     }
 
     public void withDraw(double amount) {
-        balance -= amount;
+        balance -= amount + 5.0;
     }
 
     public void deposit(double amount) {
