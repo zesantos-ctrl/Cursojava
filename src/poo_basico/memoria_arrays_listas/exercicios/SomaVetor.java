@@ -2,7 +2,7 @@ package exercicios;
 
 import java.util.Scanner;
 
-public class Soma_vetor {
+public class SomaVetor {
     public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);
 

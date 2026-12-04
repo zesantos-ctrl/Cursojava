@@ -2,7 +2,7 @@ package estrutura_sequencial.exericicio;
 
 import java.util.Scanner;
 
-public class Math {
+public class CalculosMath {
     public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);
 
@@ -22,5 +22,6 @@ public class Math {
         System.out.printf("TRAPEZIO: %.3f%n", trapezio);
         System.out.printf("QUADRADO: %.3f%n", quadrado);
         System.out.printf("RETANGULO: %.3f%n", retangulo);
+        teclado.close();
     }
 }

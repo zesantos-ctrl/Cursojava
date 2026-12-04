@@ -1,16 +1,16 @@
 package enumeracoes_composicao.fixacaoexercicio.entities;
 
-public class OrdemItem {
+public class OrderItem {
 
     private Integer quantity;
     private Double price;
 
     private Product product;
 
-    public OrdemItem() {
+    public OrderItem() {
     }
 
-    public OrdemItem(Integer quantity, Double price, Product product) {
+    public OrderItem(Integer quantity, Double price, Product product) {
         this.quantity = quantity;
         this.price = price;
         this.product = product;

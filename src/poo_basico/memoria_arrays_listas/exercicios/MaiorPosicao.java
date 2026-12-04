@@ -2,7 +2,7 @@ package exercicios;
 
 import java.util.Scanner;
 
-public class Maior_posicao {
+public class MaiorPosicao {
     public static void main(String[] args) {
 
         Scanner teclado = new Scanner(System.in);

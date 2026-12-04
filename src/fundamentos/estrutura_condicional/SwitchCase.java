@@ -2,7 +2,7 @@ package estrutura_condicional;
 
 import java.util.Scanner;
 
-public class Swiatchcase {
+public class SwitchCase {
     public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);
 
@@ -34,5 +34,6 @@ public class Swiatchcase {
                 dia = "Valro inválida";
         }
         System.out.println("Dia da semana: " + dia);
+        teclado.close();
     }
 }

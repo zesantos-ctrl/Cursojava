@@ -4,7 +4,7 @@ import java.text.SimpleDateFormat;
 import java.util.Scanner;
 
 import enumeracoes_composicao.fixacaoexercicio.entities.Client;
-import enumeracoes_composicao.fixacaoexercicio.entities.OrdemItem;
+import enumeracoes_composicao.fixacaoexercicio.entities.OrderItem;
 import enumeracoes_composicao.fixacaoexercicio.entities.Order;
 import enumeracoes_composicao.fixacaoexercicio.entities.Product;
 import enumeracoes_composicao.fixacaoexercicio.entities.enums.OrderStatus;
@@ -47,7 +47,7 @@ public class Program {
             int quantity = teclado.nextInt();
 
             Product product = new Product(productName, productPrice);
-            OrdemItem orderItem = new OrdemItem(quantity, productPrice, product);
+            OrderItem orderItem = new OrderItem(quantity, productPrice, product);
             order.addItem(orderItem);
         }
 

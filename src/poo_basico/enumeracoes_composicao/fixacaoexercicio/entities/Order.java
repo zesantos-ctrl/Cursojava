@@ -16,7 +16,7 @@ public class Order {
 
     private Client client;
 
-    private List<OrdemItem> items = new ArrayList<>();
+    private List<OrderItem> items = new ArrayList<>();
 
     public Order() {
     }
@@ -43,21 +43,21 @@ public class Order {
         this.status = status;
     }
 
-    public List<OrdemItem> getItems() {
+    public List<OrderItem> getItems() {
         return items;
     }
 
-    public void addItem(OrdemItem item) {
+    public void addItem(OrderItem item) {
         items.add(item);
     }
 
-    public void removeItem(OrdemItem item) {
+    public void removeItem(OrderItem item) {
         items.remove(item);
     }
 
     public double total() {
         double sum = 0.0;
-        for (OrdemItem item : items) {
+        for (OrderItem item : items) {
             sum += item.subTotal();
         }
         return sum;
@@ -70,7 +70,7 @@ public class Order {
         sb.append("Order status: ").append(status).append("\n");
         sb.append("Client: ").append(client).append("\n");
         sb.append("Order items:\n");
-        for (OrdemItem item : items) {
+        for (OrderItem item : items) {
             sb.append(item).append("\n");
         }
         sb.append("Total price: $").append(String.format("%.2f", total()));
