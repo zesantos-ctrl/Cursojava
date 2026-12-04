@@ -1,4 +1,4 @@
-package poo_avancado.herenca_polimorfismo;
+package herenca_polimorfismo.app;
 
 import poo_avancado.herenca_polimorfismo.entities.Account;
 import poo_avancado.herenca_polimorfismo.entities.BusinessAccount;
