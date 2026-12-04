@@ -1,4 +1,4 @@
-package java_avancado.exerciciofixacao.entities;
+package poo_avancado.herenca_polimorfismo.exerciciofixacao.entities;
 
 public class ImportedProduct extends Product {
 
@@ -21,9 +21,18 @@ public class ImportedProduct extends Product {
         this.customsFee = customsFee;
     }
 
+    public Double precoTotal() {
+        return getPreco() + customsFee;
+    }
+
     @Override
     public String priceTag() {
-        return super.priceTag() + " (Customs fee: " + customsFee + ")";
+        return getNome()
+                + " $ "
+                + String.format("%.2f", precoTotal())
+                + " (Customs fee: $ "
+                + String.format("%.2f", customsFee)
+                + ")";
     }
 
 }

@@ -1,11 +1,11 @@
-package java_avancado.exercicioresolvido.application;
+package poo_avancado.herenca_polimorfismo.exercicioresolvido.application;
 
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
 
-import java_avancado.exercicioresolvido.entities.Employee;
-import java_avancado.exercicioresolvido.entities.OutsourceEmployee;
+import poo_avancado.herenca_polimorfismo.exercicioresolvido.entities.Employee;
+import poo_avancado.herenca_polimorfismo.exercicioresolvido.entities.OutsourceEmployee;
 
 public class Program {
     public static void main(String[] args) {

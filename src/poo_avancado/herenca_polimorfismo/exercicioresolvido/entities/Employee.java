@@ -1,4 +1,4 @@
-package java_avancado.exercicioresolvido.entities;
+package poo_avancado.herenca_polimorfismo.exercicioresolvido.entities;
 
 public class Employee {
 

@@ -1,4 +1,4 @@
-package java_avancado.exerciciofixacao.entities;
+package poo_avancado.herenca_polimorfismo.exerciciofixacao.entities;
 
 public class Product {
 
@@ -30,6 +30,8 @@ public class Product {
     }
 
     public String priceTag() {
-        return preco + " - " + nome;
+        return nome + " $" + String.format("%.2f", preco);
     }
+
+
 }

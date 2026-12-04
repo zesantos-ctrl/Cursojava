@@ -1,8 +1,8 @@
-package java_avancado.herenca_polimorfismo;
+package poo_avancado.herenca_polimorfismo;
 
-import java_avancado.herenca_polimorfismo.entities.Account;
-import java_avancado.herenca_polimorfismo.entities.BusinessAccount;
-import java_avancado.herenca_polimorfismo.entities.SavingAccount;
+import poo_avancado.herenca_polimorfismo.entities.Account;
+import poo_avancado.herenca_polimorfismo.entities.BusinessAccount;
+import poo_avancado.herenca_polimorfismo.entities.SavingAccount;
 
 public class Program {
     public static void main(String[] args) {
