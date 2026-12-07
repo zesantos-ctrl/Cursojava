@@ -1,4 +1,4 @@
-package poo_avancado.herenca_polimorfismo.exerciciofixacao.entities;
+package poo_avancado.heranca_polimorfismo.exercicios.fixacao.entidades;
 
 public class Product {
 

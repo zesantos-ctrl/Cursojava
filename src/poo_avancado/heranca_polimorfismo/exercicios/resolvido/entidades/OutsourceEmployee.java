@@ -1,4 +1,4 @@
-package poo_avancado.herenca_polimorfismo.exercicioresolvido.entities;
+package poo_avancado.heranca_polimorfismo.exercicios.resolvido.entidades;
 
 public class OutsourceEmployee extends Employee {
     private Double addtionalCharge;

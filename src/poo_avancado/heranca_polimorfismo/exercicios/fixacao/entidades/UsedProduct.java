@@ -1,7 +1,11 @@
-package poo_avancado.herenca_polimorfismo.exerciciofixacao.entities;
+package poo_avancado.heranca_polimorfismo.exercicios.fixacao.entidades;
 
 import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
+
+import poo_avancado.herenca_polimorfismo.exerciciofixacao.entities.Product;
+
+import poo_avancado.heranca_polimorfismo.exercicios.fixacao.entidades.Product;
 
 public class UsedProduct extends Product {
 
