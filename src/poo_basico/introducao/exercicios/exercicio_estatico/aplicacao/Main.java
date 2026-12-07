@@ -1,6 +1,7 @@
 package poo_basico.introducao.exercicios.exercicio_estatico.aplicacao;
 
 import java.util.Scanner;
+import poo_basico.introducao.exercicios.aplicacao.Conversao;
 
 public class Main {
     public static void main(String[] args) {

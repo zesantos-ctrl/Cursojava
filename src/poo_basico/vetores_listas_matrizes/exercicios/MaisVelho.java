@@ -33,6 +33,8 @@ public class MaisVelho {
         System.out.println(maior);
 
         System.out.printf("Pessoa mais velha: %s\n", nome[posicao]);
+
+        teclado.close();
     }
 
 }

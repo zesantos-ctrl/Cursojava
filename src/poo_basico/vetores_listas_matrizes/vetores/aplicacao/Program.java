@@ -1,6 +1,7 @@
 package poo_basico.vetores_listas_matrizes.vetores.aplicacao;
 
 import java.util.Scanner;
+import poo_basico.vetores_listas_matrizes.aplicacao.Vetor2;
 
 public class Program {
     public static void main(String[] args) {

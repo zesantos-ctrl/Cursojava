@@ -1,6 +1,7 @@
 package poo_basico.introducao.exercicios.nota.aplicacao;
 
 import java.util.Scanner;
+import poo_basico.introducao.exercicios.nota.entidades.Aluno;
 
 public class Main {
     public static void main(String[] args) {

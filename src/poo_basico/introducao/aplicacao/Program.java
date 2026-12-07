@@ -1,6 +1,7 @@
 package poo_basico.introducao.aplicacao;
 
 import java.util.Scanner;
+import poo_basico.introducao.entidades.Triangulo;
 
 public class Program {
     public static void main(String[] args) {

@@ -1,6 +1,7 @@
 package poo_basico.construtores_encapsulamento.exercicios.aplicacao;
 
 import java.util.Scanner;
+import poo_basico.construtores_encapsulamento.exercicios.entidades.Banco;
 
 public class Main {
     public static void main(String[] args) {

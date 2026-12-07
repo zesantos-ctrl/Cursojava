@@ -1,8 +1,8 @@
-package poo_avancado.herenca_polimorfismo.exerciciofixacao.app;
+package poo_avancado.heranca_polimorfismo.exercicios.fixacao.aplicacao;
 
-import poo_avancado.herenca_polimorfismo.exerciciofixacao.entities.ImportedProduct;
-import poo_avancado.herenca_polimorfismo.exerciciofixacao.entities.Product;
-import poo_avancado.herenca_polimorfismo.exerciciofixacao.entities.UsedProduct;
+import poo_avancado.heranca_polimorfismo.exercicios.fixacao.entidades.Product;
+import poo_avancado.heranca_polimorfismo.exercicios.fixacao.entidades.UsedProduct;
+import poo_avancado.heranca_polimorfismo.exercicios.fixacao.entidades.ImportedProduct;
 
 import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;

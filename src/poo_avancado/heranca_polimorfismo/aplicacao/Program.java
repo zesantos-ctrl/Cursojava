@@ -1,8 +1,8 @@
-package herenca_polimorfismo.app;
+package poo_avancado.heranca_polimorfismo.aplicacao;
 
-import poo_avancado.herenca_polimorfismo.entities.Account;
-import poo_avancado.herenca_polimorfismo.entities.BusinessAccount;
-import poo_avancado.herenca_polimorfismo.entities.SavingAccount;
+import poo_avancado.heranca_polimorfismo.entidades.Account;
+import poo_avancado.heranca_polimorfismo.entidades.BusinessAccount;
+import poo_avancado.heranca_polimorfismo.entidades.SavingAccount;
 
 public class Program {
     public static void main(String[] args) {
@@ -15,6 +15,9 @@ public class Program {
         Account acc2 = new BusinessAccount(1003, "Bob", 0.0, 1000.0);
         Account acc3 = new SavingAccount(1004, "John", 0.0, 0.01);
 
+        System.out.println("Account 1001 balance: " + acc.getBalance());
+        System.out.println("Account 1001 balance: " + acc1.getBalance());
+        
         // DOWNCASTING
         BusinessAccount acc4 = (BusinessAccount) acc2;
         acc4.loan(100.0);

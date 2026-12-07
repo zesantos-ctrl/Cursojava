@@ -3,6 +3,7 @@ package poo_basico.vetores_listas_matrizes.exercicios.lista_funcionario.aplicaca
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
+import poo_basico.vetores_listas_matrizes.exercicios.lista_funcionario.entidades.Funcionario;
 
 public class Main {
     public static void main(String[] args) {

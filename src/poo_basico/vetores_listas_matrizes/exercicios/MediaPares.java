@@ -33,5 +33,6 @@ public class MediaPares {
             System.out.printf("MEDIA DOS PARES = %.1f\n", media);
         }
 
+        teclado.close();
     }
 }

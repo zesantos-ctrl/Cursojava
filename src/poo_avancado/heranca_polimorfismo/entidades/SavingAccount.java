@@ -1,4 +1,4 @@
-package poo_avancado.herenca_polimorfismo.entities;
+package poo_avancado.heranca_polimorfismo.entidades;
 
 public final class SavingAccount extends Account {
 

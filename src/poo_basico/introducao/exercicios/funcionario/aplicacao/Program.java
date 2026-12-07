@@ -1,6 +1,7 @@
 package poo_basico.introducao.exercicios.funcionario.aplicacao;
 
 import java.util.Scanner;
+import poo_basico.introducao.exercicios.funcionario.entidades.Funcionario;
 
 public class Program {
     public static void main(String[] args) {

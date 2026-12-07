@@ -1,6 +1,7 @@
 package poo_basico.vetores_listas_matrizes.exercicios.pensionato.aplicacao;
 
 import java.util.Scanner;
+import poo_basico.vetores_listas_matrizes.exercicios.pensionato.entidades.Rent;
 
 public class Pensionato {
     public static void main(String[] args) {

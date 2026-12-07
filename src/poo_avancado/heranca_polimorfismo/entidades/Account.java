@@ -1,6 +1,6 @@
-package poo_avancado.herenca_polimorfismo.entities;
+package poo_avancado.heranca_polimorfismo.entidades;
 
-public  class Account {
+public abstract class Account {
 
     private Integer number;
     private String holder;

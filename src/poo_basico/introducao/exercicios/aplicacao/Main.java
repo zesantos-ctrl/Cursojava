@@ -1,6 +1,7 @@
 package poo_basico.introducao.exercicios.aplicacao;
 
 import java.util.Scanner;
+import poo_basico.introducao.exercicios.entidades.Retangulo;
 
 public class Main {
     public static void main(String[] args) {
