@@ -8,7 +8,7 @@ public class Program {
     public static void main(String[] args) {
 
         File file = new File("C:\\temp\\in.txt");
-        Scanner teclado = null;
+        Scanner teclado = null; // não aponta para nenhum objeto
 
         try {
             teclado = new Scanner(file);
