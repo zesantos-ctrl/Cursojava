@@ -11,7 +11,7 @@ public class Account {
     public Account() {
     }
 
-    public Account(Integer number, String holder, Double balance, Double withDrawLimit) throws DomainException {
+    public Account(Integer number, String holder, Double balance, Double withDrawLimit) {
         this.number = number;
         this.holder = holder;
         this.balance = balance;
@@ -47,6 +47,28 @@ public class Account {
     }
 
     public void withDraw(Double amount) {
+        withDrawLimit(amount);
         balance -= amount;
+    }
+
+    private void withDrawLimit(Double amount) throws DomainException {
+        if (amount > getWithDrawLimit()) {
+            throw new DomainException("Error de saque: A quantia execede olimite de saque");
+        } else if (amount > getBalance()) {
+            throw new DomainException("Erro de saque: Saldo insuficiente");
+        }
+
+    }
+
+    @Override
+    public String toString() {
+        return "number: "
+                + number
+                + ", holder:  "
+                + holder
+                + ", balance:  "
+                + balance
+                + ", withDrawLimit:  "
+                + withDrawLimit;
     }
 }
