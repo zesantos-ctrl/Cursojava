@@ -7,6 +7,8 @@ import java.util.Scanner;
 
 import poo_avancado.excecao.exercicios.exercicio.model.entities.Reservation;
 import poo_avancado.excecao.exercicios.exercicio.model.myException.DomainException;
+import poo_avancado.excecao.exercicios.model.entities.Reservation;
+import poo_avancado.excecao.exercicios.model.myException.DomainException;
 
 public class Program {
     public static void main(String[] args) {

@@ -51,13 +51,12 @@ public class Account {
         balance -= amount;
     }
 
-    private void withDrawLimit(Double amount) throws DomainException {
+    private void withDrawLimit(Double amount)  {
         if (amount > getWithDrawLimit()) {
             throw new DomainException("Error de saque: A quantia execede olimite de saque");
         } else if (amount > getBalance()) {
             throw new DomainException("Erro de saque: Saldo insuficiente");
         }
-
     }
 
     @Override
