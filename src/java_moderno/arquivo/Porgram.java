@@ -6,7 +6,7 @@ import java.util.Scanner;
 
 public class Porgram {
     public static void main(String[] args) {
-        File file = new File("c:\\temp\\in.txt");
+        File file = new File("c:\\temp\\in.txt.txt");
 
         Scanner teclado = null;
         try {
