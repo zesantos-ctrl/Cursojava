@@ -1,5 +1,6 @@
 package poo_avancado.interfaces.aplication;
 
+import java.security.Provider.Service;
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 import java.util.Scanner;
@@ -30,9 +31,9 @@ public class Porgram {
         System.out.print("Preço por dia: ");
         double priceDay = teclado.nextDouble();
 
-        RentalService rs = new RentalService(priceHour, priceDay, new BrazilTaxService());
+        Service rentalService = new RentalService(pricePerDay, pricePerHour, new BrazilTaxService());
 
-        rs.processinvoice(cr);
+        rentalService.processInvoice(cr);
 
         System.out.println("Fatura: ");
         System.out.print("Pagamento basico: " + String.format("%.2f", cr.getInvoice().getBasicPayment()));
