@@ -1,6 +1,5 @@
 package poo_avancado.interfaces.aplication;
 
-import java.security.Provider.Service;
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 import java.util.Scanner;
@@ -10,7 +9,7 @@ import poo_avancado.interfaces.model.entities.Vehicle;
 import poo_avancado.interfaces.model.service.BrazilTaxService;
 import poo_avancado.interfaces.model.service.RentalService;
 
-public class Porgram {
+public class Program {
     public static void main(String[] args) {
 
         Scanner teclado = new Scanner(System.in);
@@ -19,9 +18,9 @@ public class Porgram {
         System.out.println("Entre com os dados do aluguel");
         System.out.print("Modelo do carro: ");
         String model = teclado.nextLine();
-        System.out.print("Retirada (dd/MM/yyyy hh:mm): ");
+        System.out.print("Retirada (dd/MM/yyyy HH:mm): ");
         LocalDateTime start = LocalDateTime.parse(teclado.nextLine(), fmt);
-        System.out.print("Retirada (dd/MM/yyyy hh:mm): ");
+        System.out.print("Retirada (dd/MM/yyyy HH:mm): ");
         LocalDateTime finish = LocalDateTime.parse(teclado.nextLine(), fmt);
 
         CarRental cr = new CarRental(start, finish, new Vehicle(model));
@@ -31,9 +30,9 @@ public class Porgram {
         System.out.print("Preço por dia: ");
         double priceDay = teclado.nextDouble();
 
-        Service rentalService = new RentalService(pricePerDay, pricePerHour, new BrazilTaxService());
+        RentalService rs = new RentalService(priceHour, priceDay, new BrazilTaxService());
 
-        rentalService.processInvoice(cr);
+        rs.processinvoice(cr);
 
         System.out.println("Fatura: ");
         System.out.print("Pagamento basico: " + String.format("%.2f", cr.getInvoice().getBasicPayment()));
