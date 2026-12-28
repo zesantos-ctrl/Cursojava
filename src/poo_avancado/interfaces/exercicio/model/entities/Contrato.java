@@ -48,5 +48,4 @@ public class Contrato {
     public void addParcelas(Parcela parcela) {
         parcelas.add(parcela);
     }
-
 }

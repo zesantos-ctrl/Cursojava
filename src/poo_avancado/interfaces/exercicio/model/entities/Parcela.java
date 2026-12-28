@@ -7,6 +7,9 @@ public class Parcela {
     private LocalDate dataVencimento;
     private Double valor;
 
+    public Parcela() {
+    }
+
     public Parcela(LocalDate dataVencimento, Double valor) {
         this.dataVencimento = dataVencimento;
         this.valor = valor;

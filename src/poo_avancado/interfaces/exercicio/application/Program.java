@@ -4,6 +4,7 @@ import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
 import java.util.List;
 import java.util.Scanner;
+
 import poo_avancado.interfaces.exercicio.model.entities.Contrato;
 import poo_avancado.interfaces.exercicio.model.entities.Parcela;
 import poo_avancado.interfaces.exercicio.model.service.ContratoService;
